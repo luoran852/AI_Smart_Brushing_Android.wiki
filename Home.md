@@ -2,16 +2,20 @@ Welcome to the AI_Smart_Brushing_Android wiki!😀
 ## 1. Intro
 Oral health plays an important role in human life.   
 However, the number of oral disease is increasing every year.    
-Out idea is to help people to monitor their daily tooth brushing habit with smart brushing application. 
+Our idea is to help people to monitor their daily tooth brushing habit with smart brushing application. 
 
 ## 2. Installation Environment
 Adroid SDK: 24 Minimum(Android 7.0 Nougat 🍫), 31 Targeted(Android 12 Snow Cone 🍧)
 ## 3. Library Used
 > org.tensorfow:tensorflow-lite:2.4.0 
 ## 4. How to use
-<img src="https://user-images.githubusercontent.com/72744190/171418032-6a1adf42-5120-4842-9874-56837bbfc784.jpg"  width="200" height="400"/>
-<img src="https://user-images.githubusercontent.com/72744190/171419109-d43d32bd-a215-4007-b3bf-41966364d1b5.jpg"  width="200" height="400"/>
-<img src="https://user-images.githubusercontent.com/72744190/171419235-39258961-103c-440a-8bfc-b7c7ebeee7e2.jpg"  width="200" height="400"/>
+<img src="https://user-images.githubusercontent.com/72744190/171418032-6a1adf42-5120-4842-9874-56837bbfc784.jpg"  width="200" height="400"/>   
+
+1. Splash acivity
+<img src="https://user-images.githubusercontent.com/72744190/171419109-d43d32bd-a215-4007-b3bf-41966364d1b5.jpg"  width="200" height="400"/>   
+2. Sign up
+<img src="https://user-images.githubusercontent.com/72744190/171419235-39258961-103c-440a-8bfc-b7c7ebeee7e2.jpg"  width="200" height="400"/>   
+3. Sign in
 <img src="https://user-images.githubusercontent.com/72744190/171419394-4f8da43d-a1e6-4b1f-9d07-0524aebd3a64.jpg"  width="200" height="400"/>
 <img src="https://user-images.githubusercontent.com/72744190/171419509-a8461e65-28aa-4708-b317-0f11b7279a85.jpg"  width="200" height="400"/>
 <img src="https://user-images.githubusercontent.com/72744190/171419607-c9e8a7d7-6a95-4e11-8614-f65ead493b16.jpg"  width="200" height="400"/>
@@ -32,7 +36,7 @@ dependecies {
   implementation 'org.tensorfow:tensorflow-lite:2.4.0'   
 }
 ```
-
+Wearable device code: https://github.com/YumiGo/BLE_Send_data/tree/main/BluetoothLeChatWear
 ## 6. Developers
 * [고유미] @[YumiGo](https://github.com/YumiGo): kumi1224@naver.com
 * [김정규] @[sosqre0105](https://github.com/sosqre0105): sosqre0105@gachon.ac.kr
