@@ -9,8 +9,6 @@ Adroid SDK: 24 Minimum(Android 7.0 Nougat 🍫), 31 Targeted(Android 12 Snow Con
 ## 3. Library Used
 > org.tensorfow:tensorflow-lite:2.4.0 
 ## 4. How to use
-1. Splash acivity|2. Sign up|3. Sign in
-:-------------------------:|:-------------------------:|:-------------------------:
 <img src="https://user-images.githubusercontent.com/72744190/171418032-6a1adf42-5120-4842-9874-56837bbfc784.jpg"  width="200" height="400"/>   
 <img src="https://user-images.githubusercontent.com/72744190/171419109-d43d32bd-a215-4007-b3bf-41966364d1b5.jpg"  width="200" height="400"/>   
 <img src="https://user-images.githubusercontent.com/72744190/171419235-39258961-103c-440a-8bfc-b7c7ebeee7e2.jpg"  width="200" height="400"/>   
@@ -35,10 +33,9 @@ dependecies {
   implementation 'org.tensorfow:tensorflow-lite:2.4.0'   
 }
 ```
-Wearable device code: https://github.com/YumiGo/BLE_Send_data/tree/main/BluetoothLeChatWear
 
 ## 6. Implementation
-* **Watch**
+* **Watch**: [https://github.com/YumiGo/BLE_Send_data/tree/main/BluetoothLeChatWear](https://github.com/YumiGo/BLE_Send_data/tree/main/BluetoothLeChatWear)
 * **Tooth Model (Unity)**
 * **Server**: [https://github.com/luoran852/AI_Smart_Brushing_Server](https://github.com/luoran852/AI_Smart_Brushing_Server)
 
