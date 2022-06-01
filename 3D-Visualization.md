@@ -1,4 +1,4 @@
-## Visualization Step
+# Visualization Step
 * 3D model loading 
 * Collision detection
 * Brushing Animation
@@ -51,3 +51,7 @@ And the second camera that looks at this cube will eventually be displayed.
 
 [Actual execution screen]  
 ![image](https://user-images.githubusercontent.com/76028541/171483037-a509b5ff-74a6-47ef-aa7b-c20b24fac0df.gif)
+
+# Function
+## Animation
+## User feedback
