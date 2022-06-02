@@ -13,9 +13,9 @@ Adroid SDK: 24 Minimum(Android 7.0 Nougat 🍫), 31 Targeted(Android 12 Snow Con
 This is an overall system structure diagram.
 Android smartphones and smartwatches exchange data through BLE communication, showing results of analysis of tooth brushing efficiency and visualization in 3D. The user-specific brushing data contained in the app is managed by connecting the EC2 web server of AWS and the RDS instance using mysql.
 
-## 3. Library Used
+## 4. Library Used
 > org.tensorfow:tensorflow-lite:2.4.0 
-## 4. How to use
+## 5. How to use
 |1. Splash Activity|2. Sign Up|3. Sign In|4. Click Start|
 |------|---|---|---|
 |<img src="https://user-images.githubusercontent.com/72744190/171418032-6a1adf42-5120-4842-9874-56837bbfc784.jpg"  width="200" height="400"/>|<img src="https://user-images.githubusercontent.com/72744190/171419109-d43d32bd-a215-4007-b3bf-41966364d1b5.jpg"  width="200" height="400"/>  |<img src="https://user-images.githubusercontent.com/72744190/171419235-39258961-103c-440a-8bfc-b7c7ebeee7e2.jpg"  width="200" height="400"/>|<img src="https://user-images.githubusercontent.com/72744190/171419394-4f8da43d-a1e6-4b1f-9d07-0524aebd3a64.jpg"  width="200" height="400"/>|
@@ -39,16 +39,16 @@ dependecies {
 }
 ```
 
-## 6. Implementation
+## 7. Implementation
 * **Watch**: [https://github.com/YumiGo/BLE_Send_data/tree/main/BluetoothLeChatWear](https://github.com/YumiGo/BLE_Send_data/tree/main/BluetoothLeChatWear)
 * **Tooth Model (Unity)**: https://github.com/sosqre0105/Unity_3D_Monitoring
 * **Server**: [https://github.com/luoran852/AI_Smart_Brushing_Server](https://github.com/luoran852/AI_Smart_Brushing_Server)
 
 
-## 7. Developers
+## 8. Developers
 * [고유미] @[YumiGo](https://github.com/YumiGo): kumi1224@naver.com
 * [김정규] @[sosqre0105](https://github.com/sosqre0105): sosqre0105@gachon.ac.kr
 * [김한결] @[luoran852](https://github.com/luoran852): hannn0414@naver.com
 
-## 8. Presentation Video on Youtube
+## 9. Presentation Video on Youtube
 [CLICK HERE](https://www.youtube.com/watch?v=5fQFTrwd-ZA&ab_channel=YumiKo)
