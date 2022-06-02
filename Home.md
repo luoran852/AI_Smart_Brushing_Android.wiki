@@ -6,6 +6,13 @@ Our idea is to help people to monitor their daily tooth brushing habit with smar
 
 ## 2. Installation Environment
 Adroid SDK: 24 Minimum(Android 7.0 Nougat 🍫), 31 Targeted(Android 12 Snow Cone 🍧)
+
+## 3. System Configuration
+<img width="500" alt="configuration" src="https://user-images.githubusercontent.com/72744190/171557997-5df7be68-f13e-4127-92a7-02c524ee44b4.png">
+
+This is an overall system structure diagram.
+Android smartphones and smartwatches exchange data through BLE communication, showing results of analysis of tooth brushing efficiency and visualization in 3D. The user-specific brushing data contained in the app is managed by connecting the EC2 web server of AWS and the RDS instance using mysql.
+
 ## 3. Library Used
 > org.tensorfow:tensorflow-lite:2.4.0 
 ## 4. How to use
